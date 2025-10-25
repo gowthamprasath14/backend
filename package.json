@@ -1,0 +1,19 @@
+{
+  "name": "infra-automation-backend",
+  "version": "1.0.0",
+  "description": "Backend automation for multi-cloud infrastructure deployment",
+  "main": "deploy/autoDeploy.js",
+  "scripts": {
+    "generate": "node deploy/generateTfvars.js",
+    "deploy": "node deploy/deploy.js",
+    "auto-deploy": "node deploy/autoDeploy.js",
+    "start": "node deploy/autoDeploy.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

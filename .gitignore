@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# Terraform
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/*.tfplan
+infra/tfvars_files/*.tfvars
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cloud provider credentials
+*.pem
+*.key
+gcp-credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
